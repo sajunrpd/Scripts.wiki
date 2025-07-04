@@ -1,8 +1,11 @@
-** Script Overview – Intune Device OS Compliance Monthly Report**
+# Script Overview – Intune Device OS Compliance Monthly Report
 
 This PowerShell script connects to Microsoft Graph API using a service principal (client credentials flow) to retrieve all managed devices from Microsoft Intune and generate a device compliance report based on OS version.
 
-What This Script Does
+Script Location : https://github.com/sajunrpd/Scripts/tree/main/PatchTuesdayComplianceReport
+
+
+What This Script Does ? 
 
 **Authentication**
 Uses your Azure AD app credentials (clientID, clientSecret, tenantID) to obtain an access token from Microsoft Identity Platform.
