@@ -46,6 +46,6 @@ Add new compliant Windows 10, Windows 11, macOS, and other OS versions as they a
 
 **_I used the customized CSV output from this script in Power BI to create a detailed and interactive report. It helped me easily monitor OS version compliance across all Intune-managed devices. You can do the same to visualize compliance trends and take proactive actions._**
 
-![image](https://github.com/user-attachments/assets/bbd3c1f2-37e4-413d-a111-1c40373f6415)
+![image](https://github.com/user-attachments/assets/2d5b8549-54d5-4b08-b03a-fc634087a2f1)
 
 If you need help, kindly reach our to me on sajunrpd@gmail.com / sajunrp@gmail.com
