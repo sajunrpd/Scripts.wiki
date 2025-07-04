@@ -1,5 +1,8 @@
 # Script Overview – Intune Device OS (Patch Tuesday) Compliance Monthly Report
 
+As Intune Admins, we often struggle to keep track of whether devices are truly up to date with the latest monthly OS patches. So I built a PowerShell script that connects to Microsoft Graph, pulls all enrolled devices, checks their OS versions against a list of approved builds, and neatly exports the results into a custom CSV file.
+I then plugged that data into Power BI to generate an interactive compliance dashboard — making it super easy to track:
+
 This PowerShell script connects to Microsoft Graph API using a service principal (client credentials flow) to retrieve all managed devices from Microsoft Intune and generate a device compliance report based on OS version.
 
 Script Location : https://github.com/sajunrpd/Scripts/tree/main/PatchTuesdayComplianceReport
