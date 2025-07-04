@@ -1,0 +1,37 @@
+# ### **📄 Script Overview – Intune Device OS Compliance Monthly Report**
+
+This PowerShell script connects to Microsoft Graph API using a service principal (client credentials flow) to retrieve all managed devices from Microsoft Intune and generate a device compliance report based on OS version.
+
+What This Script Does
+
+**Authentication**
+Uses your Azure AD app credentials (clientID, clientSecret, tenantID) to obtain an access token from Microsoft Identity Platform.
+
+**Device Inventory Collection**
+Calls Microsoft Graph API (/deviceManagement/managedDevices) to fetch all enrolled devices with pagination support.
+
+**Compliance Check**
+Compares each device’s OS version against a predefined list of compliant OS versions (Windows 10, Windows 11, macOS, etc.).
+
+**Classification**
+Categorizes devices by:
+
+OS Family: Windows 10 / 11 / macOS / Android / Other
+
+Compliance Status: Compliant / Non-Compliant
+
+CSV Report Export
+Exports all relevant device info, including last check-in and enrollment date, to a specified CSV file path.
+
+Summary Output
+Displays a detailed compliance summary in the console including:
+
+Total device count
+
+Count of compliant vs. non-compliant devices by OS type
+
+**I used the customized CSV output from this script in Power BI to create a detailed and interactive report. It helped me easily monitor OS version compliance across all Intune-managed devices. You can do the same to visualize compliance trends and take proactive actions.**
+
+![image](https://github.com/user-attachments/assets/bbd3c1f2-37e4-413d-a111-1c40373f6415)
+
+If you need help, kindly reach our to me on sajunrpd@gmail.com / sajunrp@gmail.com
