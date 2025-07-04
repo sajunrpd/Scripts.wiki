@@ -48,4 +48,4 @@ Add new compliant Windows 10, Windows 11, macOS, and other OS versions as they a
 
 ![image](https://github.com/user-attachments/assets/44d79229-b771-44e8-a9e6-600970ca488d)
 
-If you need help, kindly reach our to me on sajunrpd@gmail.com / sajunrp@gmail.com
+If you need help, kindly reach out to me on sajunrpd@gmail.com / sajunrp@gmail.com
