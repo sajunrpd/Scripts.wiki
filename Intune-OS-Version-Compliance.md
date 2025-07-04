@@ -40,13 +40,8 @@ Make sure to regularly update the PowerShell script with the latest relevant OS 
 ### Define list of compliant OS versions
 ### ⚠️ NOTE: This list must be updated monthly to include the latest OS versions released via Patch Tuesday updates.
 ### Add new compliant Windows 10, Windows 11, macOS, and other OS versions as they are approved by your organization or Microsoft.
-$compliantVersions = @(
-    "10.0.26100.4349","10.0.26100.4351","10.0.26100.4484", # Windows 11 24H2 - June 2025 Patch
-    "10.0.22621.5472", "10.0.22631.5472","10.0.22631.5549","10.0.22621.5549", # Windows 11 23H2 - June 2025 Patch
-    "10.0.19045.6036", # Windows 10 - June 24 Patch
-    "10.0.19044.5965", "10.0.19045.5965", "10.0.19045.5968", # Windows 10 - June 10 Patch
-    "15.5.0", "15.5", "14.7.6" # macOS compliant versions
-)
+
+![image](https://github.com/user-attachments/assets/ed7d351e-4647-4f70-9c45-ab81e1cb3bc1)
 
 ## I used the customized CSV output from this script in Power BI to create a detailed and interactive report. It helped me easily monitor OS version compliance across all Intune-managed devices. You can do the same to visualize compliance trends and take proactive actions.
 
