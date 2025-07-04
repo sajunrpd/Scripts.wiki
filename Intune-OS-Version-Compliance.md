@@ -33,17 +33,18 @@ Total device count
 
 Count of compliant vs. non-compliant devices by OS type
 
-What needs to change to your environment ? 
+## What needs to change to your environment ? 
 
 Make sure to regularly update the PowerShell script with the latest relevant OS versions to ensure accurate compliance reporting.
 
 ### Define list of compliant OS versions
-### ⚠️ NOTE: This list must be updated monthly to include the latest OS versions released via Patch Tuesday updates.
-### Add new compliant Windows 10, Windows 11, macOS, and other OS versions as they are approved by your organization or Microsoft.
+⚠️ **NOTE:** This list must be updated monthly to include the latest OS versions released via Patch Tuesday updates.
+
+Add new compliant Windows 10, Windows 11, macOS, and other OS versions as they are approved by your organization or Microsoft.
 
 ![image](https://github.com/user-attachments/assets/ed7d351e-4647-4f70-9c45-ab81e1cb3bc1)
 
-## I used the customized CSV output from this script in Power BI to create a detailed and interactive report. It helped me easily monitor OS version compliance across all Intune-managed devices. You can do the same to visualize compliance trends and take proactive actions.
+**_I used the customized CSV output from this script in Power BI to create a detailed and interactive report. It helped me easily monitor OS version compliance across all Intune-managed devices. You can do the same to visualize compliance trends and take proactive actions._**
 
 ![image](https://github.com/user-attachments/assets/bbd3c1f2-37e4-413d-a111-1c40373f6415)
 
